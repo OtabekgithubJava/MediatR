@@ -1,0 +1,16 @@
+/Users/otabek_coding/Desktop/EYUF/Medium/Medium.Application/bin/Debug/net8.0/Medium.Application.deps.json
+/Users/otabek_coding/Desktop/EYUF/Medium/Medium.Application/bin/Debug/net8.0/Medium.Application.dll
+/Users/otabek_coding/Desktop/EYUF/Medium/Medium.Application/bin/Debug/net8.0/Medium.Application.pdb
+/Users/otabek_coding/Desktop/EYUF/Medium/Medium.Application/bin/Debug/net8.0/Medium.Domain.dll
+/Users/otabek_coding/Desktop/EYUF/Medium/Medium.Application/bin/Debug/net8.0/Medium.Domain.pdb
+/Users/otabek_coding/Desktop/EYUF/Medium/Medium.Application/obj/Debug/net8.0/Medium.Application.csproj.AssemblyReference.cache
+/Users/otabek_coding/Desktop/EYUF/Medium/Medium.Application/obj/Debug/net8.0/Medium.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/otabek_coding/Desktop/EYUF/Medium/Medium.Application/obj/Debug/net8.0/Medium.Application.AssemblyInfoInputs.cache
+/Users/otabek_coding/Desktop/EYUF/Medium/Medium.Application/obj/Debug/net8.0/Medium.Application.AssemblyInfo.cs
+/Users/otabek_coding/Desktop/EYUF/Medium/Medium.Application/obj/Debug/net8.0/Medium.Application.csproj.CoreCompileInputs.cache
+/Users/otabek_coding/Desktop/EYUF/Medium/Medium.Application/obj/Debug/net8.0/Medium.Application.sourcelink.json
+/Users/otabek_coding/Desktop/EYUF/Medium/Medium.Application/obj/Debug/net8.0/Medium.A.416671BB.Up2Date
+/Users/otabek_coding/Desktop/EYUF/Medium/Medium.Application/obj/Debug/net8.0/Medium.Application.dll
+/Users/otabek_coding/Desktop/EYUF/Medium/Medium.Application/obj/Debug/net8.0/refint/Medium.Application.dll
+/Users/otabek_coding/Desktop/EYUF/Medium/Medium.Application/obj/Debug/net8.0/Medium.Application.pdb
+/Users/otabek_coding/Desktop/EYUF/Medium/Medium.Application/obj/Debug/net8.0/ref/Medium.Application.dll

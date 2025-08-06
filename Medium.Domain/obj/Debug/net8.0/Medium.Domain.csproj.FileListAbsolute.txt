@@ -1,0 +1,13 @@
+/Users/otabek_coding/Desktop/EYUF/Medium/Medium.Domain/bin/Debug/net8.0/Medium.Domain.deps.json
+/Users/otabek_coding/Desktop/EYUF/Medium/Medium.Domain/bin/Debug/net8.0/Medium.Domain.dll
+/Users/otabek_coding/Desktop/EYUF/Medium/Medium.Domain/bin/Debug/net8.0/Medium.Domain.pdb
+/Users/otabek_coding/Desktop/EYUF/Medium/Medium.Domain/obj/Debug/net8.0/Medium.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/otabek_coding/Desktop/EYUF/Medium/Medium.Domain/obj/Debug/net8.0/Medium.Domain.AssemblyInfoInputs.cache
+/Users/otabek_coding/Desktop/EYUF/Medium/Medium.Domain/obj/Debug/net8.0/Medium.Domain.AssemblyInfo.cs
+/Users/otabek_coding/Desktop/EYUF/Medium/Medium.Domain/obj/Debug/net8.0/Medium.Domain.csproj.CoreCompileInputs.cache
+/Users/otabek_coding/Desktop/EYUF/Medium/Medium.Domain/obj/Debug/net8.0/Medium.Domain.sourcelink.json
+/Users/otabek_coding/Desktop/EYUF/Medium/Medium.Domain/obj/Debug/net8.0/Medium.Domain.dll
+/Users/otabek_coding/Desktop/EYUF/Medium/Medium.Domain/obj/Debug/net8.0/refint/Medium.Domain.dll
+/Users/otabek_coding/Desktop/EYUF/Medium/Medium.Domain/obj/Debug/net8.0/Medium.Domain.pdb
+/Users/otabek_coding/Desktop/EYUF/Medium/Medium.Domain/obj/Debug/net8.0/ref/Medium.Domain.dll
+/Users/otabek_coding/Desktop/EYUF/Medium/Medium.Domain/obj/Debug/net8.0/Medium.Domain.csproj.AssemblyReference.cache
