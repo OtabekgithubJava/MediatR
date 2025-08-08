@@ -68,6 +68,7 @@ namespace Medium.Infrastructure.Migrations
                         .HasColumnType("text");
 
                     b.Property<string>("Yaratilgan_vaqt")
+                        .IsRequired()
                         .HasColumnType("text");
 
                     b.HasKey("Id");

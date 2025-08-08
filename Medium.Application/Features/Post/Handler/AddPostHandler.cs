@@ -23,12 +23,10 @@ public class AddPostHandler : IRequestHandler<AddPostCommand, int>
             Sarlavha = request.maqola.Sarlavha,
             Muallif_id = request.maqola.Muallif_id,
             Matn = request.maqola.Matn,
-            Yaratilgan_vaqt = Convert.ToString(DateTime.UtcNow, CultureInfo.InvariantCulture)
+            Yaratilgan_vaqt = DateTime.UtcNow.ToString("o") 
         };
 
         await _repo.AddAsync(yangi_maqola);
         return 1;
     }
-    
-    
 }

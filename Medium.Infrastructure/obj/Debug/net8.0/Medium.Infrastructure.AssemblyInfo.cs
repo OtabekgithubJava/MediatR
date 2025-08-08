@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Medium.Infrastructure")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d0fd8e87c6f2ba15672196bc49cb477c26b7b9c5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3aa2f3a55df123c90a40a7d65b85b1270d3788f4")]
 [assembly: System.Reflection.AssemblyProductAttribute("Medium.Infrastructure")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Medium.Infrastructure")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
